@@ -1,0 +1,13 @@
+[INFO] [launch]: All log files can be found below /home/hiroya0928/.ros/log/2026-06-17-13-26-32-632092-DESKTOP-E4VH7EG-14319
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gps_sim_node-1]: process started with pid [14343]
+[INFO] [mpc_node-2]: process started with pid [14345]
+[INFO] [solar_state_node-3]: process started with pid [14347]
+[INFO] [dashboard_node-4]: process started with pid [14349]
+[INFO] [logger_node-5]: process started with pid [14351]
+[solar_state_node-3] [INFO] [1781670394.696812605] [solar_state_node]: SolarStateNode started.
+[logger_node-5] [INFO] [1781670394.985652046] [logger_node]: LoggerNode started: outputs/logs/solar_prerace_20260617_132634.csv
+[dashboard_node-4] [INFO] [1781670394.995617865] [dashboard_node]: Dashboard server at http://0.0.0.0:8080 (dir=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/dashboard)
+[gps_sim_node-1] [INFO] [1781670395.523684143] [gps_sim_node]: GPSSimNode started.
+[mpc_node-2] [INFO] [1781670396.067845776] [mpc_node]: Loaded 9 stop points from /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/data/race/bwsc_control_stops_sample.yaml
+[mpc_node-2] [INFO] [1781670396.214868360] [mpc_node]: MPCNode started (solarcar mode).

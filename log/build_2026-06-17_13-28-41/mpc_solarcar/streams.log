@@ -1,0 +1,32 @@
+[7.094s] Invoking command in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main': PYTHONPATH=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_solarcar build --build-base /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/build install --record /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/install.log --single-version-externally-managed install_data
+[10.082s] running egg_info
+[10.096s] writing build/mpc_solarcar/mpc_solarcar.egg-info/PKG-INFO
+[10.111s] writing dependency_links to build/mpc_solarcar/mpc_solarcar.egg-info/dependency_links.txt
+[10.126s] writing entry points to build/mpc_solarcar/mpc_solarcar.egg-info/entry_points.txt
+[10.143s] writing requirements to build/mpc_solarcar/mpc_solarcar.egg-info/requires.txt
+[10.156s] writing top-level names to build/mpc_solarcar/mpc_solarcar.egg-info/top_level.txt
+[10.397s] reading manifest file 'build/mpc_solarcar/mpc_solarcar.egg-info/SOURCES.txt'
+[10.713s] writing manifest file 'build/mpc_solarcar/mpc_solarcar.egg-info/SOURCES.txt'
+[10.720s] running build
+[10.726s] running build_py
+[11.108s] running install
+[11.116s] running install_lib
+[12.087s] running install_data
+[13.078s] running install_egg_info
+[13.099s] removing '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar-0.1.0-py3.10.egg-info' (and everything under it)
+[13.198s] Copying build/mpc_solarcar/mpc_solarcar.egg-info to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar-0.1.0-py3.10.egg-info
+[13.552s] running install_scripts
+[13.653s] Installing can_obd_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.672s] Installing config_wizard_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.690s] Installing dashboard_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.718s] Installing distance_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.738s] Installing gps_sim_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.758s] Installing grade_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.777s] Installing logger_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.794s] Installing mpc_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.814s] Installing panel_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.832s] Installing preflight_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.853s] Installing solar_state_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.874s] Installing throttle_advisory_node script to /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar
+[13.896s] writing list of installed files to '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/install.log'
+[13.942s] Invoked command in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main' returned '0': PYTHONPATH=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_solarcar build --build-base /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/build install --record /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/install.log --single-version-externally-managed install_data

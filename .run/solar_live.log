@@ -1,0 +1,21 @@
+[INFO] [launch]: All log files can be found below /home/hiroya0928/.ros/log/2026-06-17-14-18-32-789288-DESKTOP-E4VH7EG-16122
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [mpc_node-1]: process started with pid [16148]
+[INFO] [dashboard_node-2]: process started with pid [16150]
+[INFO] [logger_node-3]: process started with pid [16152]
+[INFO] [weather_fetch_node-4]: process started with pid [16154]
+[INFO] [solar_autocal_node-5]: process started with pid [16156]
+[INFO] [speed_command_bridge_node-6]: process started with pid [16158]
+[INFO] [distance_node-7]: process started with pid [16160]
+[INFO] [grade_node-8]: process started with pid [16162]
+[solar_autocal_node-5] [INFO] [1781673515.247795910] [solar_autocal_node]: SolarAutoCalNode started.
+[distance_node-7] [INFO] [1781673515.313539922] [distance_node]: DistanceNode started.
+[speed_command_bridge_node-6] [INFO] [1781673515.360326498] [speed_command_bridge_node]: SpeedCommandBridgeNode started: topic=/vehicle/speed_cmd_kmh, udp=False
+[logger_node-3] [INFO] [1781673515.660225081] [logger_node]: LoggerNode started: outputs/logs/solar_live_20260617_141835.csv
+[grade_node-8] [INFO] [1781673515.905098189] [grade_node]: GradeNode started.
+[dashboard_node-2] [INFO] [1781673516.599111661] [dashboard_node]: Dashboard server at http://0.0.0.0:8080 (dir=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/dashboard)
+[mpc_node-1] [INFO] [1781673517.220886840] [mpc_node]: Loaded 9 stop points from /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/data/race/bwsc_control_stops_sample.yaml
+[mpc_node-1] [WARN] [1781673517.372517612] [mpc_node]: lower_dt and lower_rate_hz mismatch; using lower_dt for prediction.
+[mpc_node-1] [INFO] [1781673517.424252805] [mpc_node]: MPCNode started (solarcar mode).
+[weather_fetch_node-4] [INFO] [1781673518.058481528] [weather_fetch_node]: openmeteo 2026-06-17T05:18:37Z lat=-12.46340 lon=130.84560 src=fallback rows=427
+[weather_fetch_node-4] [INFO] [1781673518.121111995] [weather_fetch_node]: WeatherFetchNode started: provider=openmeteo, out=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/data/weather/bwsc_forecast_sample_10min.csv

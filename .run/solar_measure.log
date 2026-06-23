@@ -1,0 +1,60 @@
+[INFO] [launch]: All log files can be found below /home/hiroya0928/.ros/log/2026-06-17-13-27-21-699257-DESKTOP-E4VH7EG-14542
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dashboard_node-1]: process started with pid [14563]
+[INFO] [logger_node-2]: process started with pid [14565]
+[INFO] [distance_node-3]: process started with pid [14567]
+[INFO] [grade_node-4]: process started with pid [14569]
+[distance_node-3] [INFO] [1781670446.241658496] [distance_node]: DistanceNode started.
+[grade_node-4] [INFO] [1781670446.358966342] [grade_node]: GradeNode started.
+[dashboard_node-1] [INFO] [1781670446.611769050] [dashboard_node]: Dashboard server at http://0.0.0.0:8080 (dir=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/dashboard)
+[logger_node-2] [INFO] [1781670446.612728927] [logger_node]: LoggerNode started: outputs/logs/solar_measurement_20260617_132726.csv
+[dashboard_node-1] ----------------------------------------
+[dashboard_node-1] Exception occurred during processing of request from ('127.0.0.1', 47130)
+[dashboard_node-1] Traceback (most recent call last):
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 683, in process_request_thread
+[dashboard_node-1]     self.finish_request(request, client_address)
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 360, in finish_request
+[dashboard_node-1]     self.RequestHandlerClass(request, client_address, self)
+[dashboard_node-1]   File "/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar/dashboard_node.py", line 21, in __init__
+[dashboard_node-1]     super().__init__(*args, directory=directory, **kwargs)
+[dashboard_node-1]   File "/usr/lib/python3.10/http/server.py", line 668, in __init__
+[dashboard_node-1]     super().__init__(*args, **kwargs)
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 747, in __init__
+[dashboard_node-1]     self.handle()
+[dashboard_node-1]   File "/usr/lib/python3.10/http/server.py", line 433, in handle
+[dashboard_node-1]     self.handle_one_request()
+[dashboard_node-1]   File "/usr/lib/python3.10/http/server.py", line 421, in handle_one_request
+[dashboard_node-1]     method()
+[dashboard_node-1]   File "/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar/dashboard_node.py", line 25, in do_GET
+[dashboard_node-1]     self._send_json(self._node.get_state())
+[dashboard_node-1]   File "/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar/dashboard_node.py", line 39, in _send_json
+[dashboard_node-1]     self.wfile.write(payload)
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 826, in write
+[dashboard_node-1]     self._sock.sendall(b)
+[dashboard_node-1] BrokenPipeError: [Errno 32] Broken pipe
+[dashboard_node-1] ----------------------------------------
+[dashboard_node-1] ----------------------------------------
+[dashboard_node-1] Exception occurred during processing of request from ('127.0.0.1', 47140)
+[dashboard_node-1] Traceback (most recent call last):
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 683, in process_request_thread
+[dashboard_node-1]     self.finish_request(request, client_address)
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 360, in finish_request
+[dashboard_node-1]     self.RequestHandlerClass(request, client_address, self)
+[dashboard_node-1]   File "/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar/dashboard_node.py", line 21, in __init__
+[dashboard_node-1]     super().__init__(*args, directory=directory, **kwargs)
+[dashboard_node-1]   File "/usr/lib/python3.10/http/server.py", line 668, in __init__
+[dashboard_node-1]     super().__init__(*args, **kwargs)
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 747, in __init__
+[dashboard_node-1]     self.handle()
+[dashboard_node-1]   File "/usr/lib/python3.10/http/server.py", line 433, in handle
+[dashboard_node-1]     self.handle_one_request()
+[dashboard_node-1]   File "/usr/lib/python3.10/http/server.py", line 421, in handle_one_request
+[dashboard_node-1]     method()
+[dashboard_node-1]   File "/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar/dashboard_node.py", line 25, in do_GET
+[dashboard_node-1]     self._send_json(self._node.get_state())
+[dashboard_node-1]   File "/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar/dashboard_node.py", line 39, in _send_json
+[dashboard_node-1]     self.wfile.write(payload)
+[dashboard_node-1]   File "/usr/lib/python3.10/socketserver.py", line 826, in write
+[dashboard_node-1]     self._sock.sendall(b)
+[dashboard_node-1] BrokenPipeError: [Errno 32] Broken pipe
+[dashboard_node-1] ----------------------------------------

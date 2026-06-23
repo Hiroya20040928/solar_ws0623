@@ -1,0 +1,7 @@
+model_fit:
+  CdA: 1.276078
+  Crr: 0.0001
+  P_aux: 11285.141
+  grade_scale: -6.046369
+  fit_rows: 179
+  rmse_w: 367.594

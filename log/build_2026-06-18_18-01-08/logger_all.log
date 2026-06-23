@@ -1,0 +1,92 @@
+[0.975s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'mpc_solarcar']
+[0.976s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['mpc_solarcar'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e0c455fe290>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e0c455fdde0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e0c455fdde0>>, mixin_verb=('build',))
+[1.772s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.773s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.774s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.775s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.775s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.776s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.777s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main'
+[1.779s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.780s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.781s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.782s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.783s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.784s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.784s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.785s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.841s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_python' and name 'mpc_solarcar'
+[1.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.843s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.844s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.844s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.004s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.005s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.055s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install
+[2.058s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 341 installed packages in /opt/ros/humble
+[2.062s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.161s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'cmake_args' from command line to 'None'
+[2.162s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'cmake_target' from command line to 'None'
+[2.163s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.165s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'cmake_clean_cache' from command line to 'False'
+[2.166s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'cmake_clean_first' from command line to 'False'
+[2.167s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'cmake_force_configure' from command line to 'False'
+[2.168s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'ament_cmake_args' from command line to 'None'
+[2.169s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'catkin_cmake_args' from command line to 'None'
+[2.169s] Level 5:colcon.colcon_core.verb:set package 'mpc_solarcar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.170s] DEBUG:colcon.colcon_core.verb:Building package 'mpc_solarcar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar', 'merge_install': False, 'path': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main', 'symlink_install': False, 'test_result_base': None}
+[2.171s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.173s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.174s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main' with build type 'ament_python'
+[2.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_solarcar', 'ament_prefix_path')
+[2.199s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/hook/ament_prefix_path.ps1'
+[2.222s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/hook/ament_prefix_path.dsv'
+[2.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/hook/ament_prefix_path.sh'
+[2.283s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.284s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.387s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main'
+[3.388s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.389s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.518s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main': PYTHONPATH=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_solarcar build --build-base /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/build install --record /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/install.log --single-version-externally-managed install_data
+[13.072s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main' returned '0': PYTHONPATH=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/mpc_solarcar build --build-base /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/build install --record /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/install.log --single-version-externally-managed install_data
+[13.096s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar' for CMake module files
+[13.256s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar' for CMake config files
+[13.571s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib'
+[13.577s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/bin'
+[13.579s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/pkgconfig/mpc_solarcar.pc'
+[13.582s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages'
+[13.586s] Level 1:colcon.colcon_core.shell:create_environment_hook('mpc_solarcar', 'pythonpath')
+[13.587s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/hook/pythonpath.ps1'
+[13.607s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/hook/pythonpath.dsv'
+[13.627s] INFO:colcon.colcon_core.shell:Creating environment hook '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/hook/pythonpath.sh'
+[13.651s] Level 1:colcon.colcon_core.environment:checking '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/bin'
+[13.653s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mpc_solarcar)
+[13.655s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/package.ps1'
+[13.679s] INFO:colcon.colcon_core.shell:Creating package descriptor '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/package.dsv'
+[13.702s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/package.sh'
+[13.724s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/package.bash'
+[13.749s] INFO:colcon.colcon_core.shell:Creating package script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/package.zsh'
+[13.770s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/colcon-core/packages/mpc_solarcar)
+[13.784s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[13.787s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[13.815s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[13.817s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[13.911s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[13.912s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[13.913s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[13.914s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[13.938s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[13.939s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[13.941s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/local_setup.ps1'
+[13.952s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/_local_setup_util_ps1.py'
+[13.965s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/setup.ps1'
+[13.992s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/local_setup.sh'
+[14.005s] INFO:colcon.colcon_core.shell:Creating prefix util module '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/_local_setup_util_sh.py'
+[14.015s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/setup.sh'
+[14.037s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/local_setup.bash'
+[14.051s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/setup.bash'
+[14.071s] INFO:colcon.colcon_core.shell:Creating prefix script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/local_setup.zsh'
+[14.085s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/setup.zsh'

@@ -1,0 +1,8 @@
+casadi
+matplotlib
+numpy
+pandas
+python-can
+pyyaml
+scipy
+setuptools

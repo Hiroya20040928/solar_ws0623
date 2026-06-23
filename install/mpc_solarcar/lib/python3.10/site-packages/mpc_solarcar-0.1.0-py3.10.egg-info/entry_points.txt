@@ -1,0 +1,19 @@
+[console_scripts]
+can_obd_node = mpc_solarcar.can_obd_node:main
+config_wizard_node = mpc_solarcar.config_wizard_node:main
+dashboard_node = mpc_solarcar.dashboard_node:main
+distance_node = mpc_solarcar.distance_node:main
+gps_sim_node = mpc_solarcar.gps_sim_node:main
+grade_node = mpc_solarcar.grade_node:main
+logger_node = mpc_solarcar.logger_node:main
+mpc_node = mpc_solarcar.mpc_node:main
+panel_node = mpc_solarcar.panel_node:main
+preflight_node = mpc_solarcar.preflight_node:main
+solar_autocal_node = mpc_solarcar.solar_autocal_node:main
+solar_state_node = mpc_solarcar.solar_state_node:main
+speed_command_bridge_node = mpc_solarcar.speed_command_bridge_node:main
+telemetry_text_bridge_node = mpc_solarcar.telemetry_text_bridge_node:main
+throttle_advisory_node = mpc_solarcar.throttle_advisory_node:main
+weather_fetch_node = mpc_solarcar.weather_fetch_node:main
+wind_correction_node = mpc_solarcar.wind_correction_node:main
+

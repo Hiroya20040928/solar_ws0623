@@ -1,0 +1,6 @@
+source;share/mpc_solarcar/hook/pythonpath.ps1
+source;share/mpc_solarcar/hook/pythonpath.dsv
+source;share/mpc_solarcar/hook/pythonpath.sh
+source;share/mpc_solarcar/hook/ament_prefix_path.ps1
+source;share/mpc_solarcar/hook/ament_prefix_path.dsv
+source;share/mpc_solarcar/hook/ament_prefix_path.sh

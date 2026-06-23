@@ -1,0 +1,192 @@
+[0.000000] (-) TimerEvent: {}
+[0.000621] (mpc_solarcar) JobQueued: {'identifier': 'mpc_solarcar', 'dependencies': OrderedDict()}
+[0.001972] (mpc_solarcar) JobStarted: {'identifier': 'mpc_solarcar'}
+[0.098103] (-) TimerEvent: {}
+[0.199691] (-) TimerEvent: {}
+[0.301811] (-) TimerEvent: {}
+[0.402887] (-) TimerEvent: {}
+[0.503976] (-) TimerEvent: {}
+[0.605474] (-) TimerEvent: {}
+[0.706526] (-) TimerEvent: {}
+[0.808604] (-) TimerEvent: {}
+[0.909716] (-) TimerEvent: {}
+[1.010729] (-) TimerEvent: {}
+[1.111691] (-) TimerEvent: {}
+[1.212862] (-) TimerEvent: {}
+[1.314149] (-) TimerEvent: {}
+[1.415353] (-) TimerEvent: {}
+[1.516254] (-) TimerEvent: {}
+[1.617234] (-) TimerEvent: {}
+[1.718067] (-) TimerEvent: {}
+[1.819138] (-) TimerEvent: {}
+[1.920430] (-) TimerEvent: {}
+[2.021553] (-) TimerEvent: {}
+[2.122334] (-) TimerEvent: {}
+[2.223483] (-) TimerEvent: {}
+[2.324567] (-) TimerEvent: {}
+[2.426048] (-) TimerEvent: {}
+[2.526754] (-) TimerEvent: {}
+[2.627904] (-) TimerEvent: {}
+[2.728677] (-) TimerEvent: {}
+[2.829845] (-) TimerEvent: {}
+[2.930792] (-) TimerEvent: {}
+[3.031971] (-) TimerEvent: {}
+[3.133021] (-) TimerEvent: {}
+[3.234053] (-) TimerEvent: {}
+[3.334909] (-) TimerEvent: {}
+[3.339905] (mpc_solarcar) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/mpc_solarcar', 'build', '--build-base', '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/build', 'install', '--record', '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main', 'env': {'USER': 'hiroya0928', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/hiroya0928', 'OLDPWD': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'hiroya0928', 'NAME': 'DESKTOP-E4VH7EG', 'WSL_INTEROP': '/run/WSL/636_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/hiroya0928/.local/bin:/home/hiroya0928/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/Microsoft.PowerShell_7.6.2.0_x64__8wekyb3d8bbwe:/mnt/c/Users/user/.codex/tmp/arg0/codex-arg0Nq8Jds:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Tailscale/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/GitHub CLI/:/mnt/c/Users/user/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/user/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/user/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/user/AppData/Local/PowerToys/DSCModules/:/mnt/c/Users/user/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/user/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/user/AppData/Roaming/npm:/mnt/c/Users/user/AppData/Local/Microsoft/WinGet/Packages/Microsoft.SaRACmd_Microsoft.Winget.Source_8wekyb3d8bbwe/SaRACmd_17_01_3954_000:/mnt/c/Users/user/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/user/.vscode/extensions/openai.chatgpt-26.609.30741-win32-x64/bin/windows-x86_64:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar:/opt/ros/humble', 'SHELL': '/bin/bash', 'AMENT_TRACE_SETUP_FILES': '', 'PWD': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/build/mpc_solarcar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages:/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'WSLENV': ''}, 'shell': False}
+[3.435061] (-) TimerEvent: {}
+[3.536139] (-) TimerEvent: {}
+[3.636828] (-) TimerEvent: {}
+[3.738108] (-) TimerEvent: {}
+[3.839620] (-) TimerEvent: {}
+[3.940869] (-) TimerEvent: {}
+[4.041699] (-) TimerEvent: {}
+[4.143441] (-) TimerEvent: {}
+[4.244574] (-) TimerEvent: {}
+[4.346116] (-) TimerEvent: {}
+[4.447340] (-) TimerEvent: {}
+[4.548598] (-) TimerEvent: {}
+[4.649521] (-) TimerEvent: {}
+[4.729859] (mpc_solarcar) StdoutLine: {'line': b'running egg_info\n'}
+[4.738380] (mpc_solarcar) StdoutLine: {'line': b'writing build/mpc_solarcar/mpc_solarcar.egg-info/PKG-INFO\n'}
+[4.749676] (-) TimerEvent: {}
+[4.753087] (mpc_solarcar) StdoutLine: {'line': b'writing dependency_links to build/mpc_solarcar/mpc_solarcar.egg-info/dependency_links.txt\n'}
+[4.767959] (mpc_solarcar) StdoutLine: {'line': b'writing entry points to build/mpc_solarcar/mpc_solarcar.egg-info/entry_points.txt\n'}
+[4.778452] (mpc_solarcar) StdoutLine: {'line': b'writing requirements to build/mpc_solarcar/mpc_solarcar.egg-info/requires.txt\n'}
+[4.785599] (mpc_solarcar) StdoutLine: {'line': b'writing top-level names to build/mpc_solarcar/mpc_solarcar.egg-info/top_level.txt\n'}
+[4.849815] (-) TimerEvent: {}
+[4.950701] (-) TimerEvent: {}
+[5.051410] (-) TimerEvent: {}
+[5.152593] (-) TimerEvent: {}
+[5.253398] (-) TimerEvent: {}
+[5.286317] (mpc_solarcar) StdoutLine: {'line': b"reading manifest file 'build/mpc_solarcar/mpc_solarcar.egg-info/SOURCES.txt'\n"}
+[5.353539] (-) TimerEvent: {}
+[5.454408] (-) TimerEvent: {}
+[5.555347] (-) TimerEvent: {}
+[5.656255] (-) TimerEvent: {}
+[5.757071] (-) TimerEvent: {}
+[5.854559] (mpc_solarcar) StdoutLine: {'line': b"writing manifest file 'build/mpc_solarcar/mpc_solarcar.egg-info/SOURCES.txt'\n"}
+[5.858079] (-) TimerEvent: {}
+[5.861245] (mpc_solarcar) StdoutLine: {'line': b'running build\n'}
+[5.864006] (mpc_solarcar) StdoutLine: {'line': b'running build_py\n'}
+[5.958229] (-) TimerEvent: {}
+[6.058973] (-) TimerEvent: {}
+[6.160081] (-) TimerEvent: {}
+[6.261215] (-) TimerEvent: {}
+[6.362008] (-) TimerEvent: {}
+[6.384154] (mpc_solarcar) StdoutLine: {'line': b'running install\n'}
+[6.387779] (mpc_solarcar) StdoutLine: {'line': b'running install_lib\n'}
+[6.462186] (-) TimerEvent: {}
+[6.563319] (-) TimerEvent: {}
+[6.664083] (-) TimerEvent: {}
+[6.765197] (-) TimerEvent: {}
+[6.865989] (-) TimerEvent: {}
+[6.968027] (-) TimerEvent: {}
+[7.068731] (-) TimerEvent: {}
+[7.169804] (-) TimerEvent: {}
+[7.270557] (-) TimerEvent: {}
+[7.371400] (-) TimerEvent: {}
+[7.472654] (-) TimerEvent: {}
+[7.573630] (-) TimerEvent: {}
+[7.674934] (-) TimerEvent: {}
+[7.775883] (-) TimerEvent: {}
+[7.955150] (-) TimerEvent: {}
+[8.117020] (-) TimerEvent: {}
+[8.221952] (-) TimerEvent: {}
+[8.284029] (mpc_solarcar) StdoutLine: {'line': b'running install_data\n'}
+[8.322106] (-) TimerEvent: {}
+[8.430140] (-) TimerEvent: {}
+[8.541468] (-) TimerEvent: {}
+[8.662408] (-) TimerEvent: {}
+[8.769097] (-) TimerEvent: {}
+[8.951227] (-) TimerEvent: {}
+[9.067621] (-) TimerEvent: {}
+[9.245943] (-) TimerEvent: {}
+[9.355076] (-) TimerEvent: {}
+[9.475330] (-) TimerEvent: {}
+[9.591888] (-) TimerEvent: {}
+[9.703421] (-) TimerEvent: {}
+[9.811949] (-) TimerEvent: {}
+[9.913810] (-) TimerEvent: {}
+[10.015131] (-) TimerEvent: {}
+[10.122801] (-) TimerEvent: {}
+[10.256058] (-) TimerEvent: {}
+[10.359430] (-) TimerEvent: {}
+[10.464589] (-) TimerEvent: {}
+[10.565701] (-) TimerEvent: {}
+[10.666490] (-) TimerEvent: {}
+[10.767590] (-) TimerEvent: {}
+[10.868301] (-) TimerEvent: {}
+[10.969439] (-) TimerEvent: {}
+[11.070120] (-) TimerEvent: {}
+[11.171011] (-) TimerEvent: {}
+[11.271712] (-) TimerEvent: {}
+[11.372639] (-) TimerEvent: {}
+[11.473430] (-) TimerEvent: {}
+[11.576503] (-) TimerEvent: {}
+[11.677341] (-) TimerEvent: {}
+[11.778489] (-) TimerEvent: {}
+[11.879230] (-) TimerEvent: {}
+[11.980427] (-) TimerEvent: {}
+[12.081349] (-) TimerEvent: {}
+[12.182217] (-) TimerEvent: {}
+[12.246157] (mpc_solarcar) StdoutLine: {'line': b'running install_egg_info\n'}
+[12.263460] (mpc_solarcar) StdoutLine: {'line': b"removing '/mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[12.282402] (-) TimerEvent: {}
+[12.353904] (mpc_solarcar) StdoutLine: {'line': b'Copying build/mpc_solarcar/mpc_solarcar.egg-info to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/python3.10/site-packages/mpc_solarcar-0.1.0-py3.10.egg-info\n'}
+[12.382543] (-) TimerEvent: {}
+[12.483538] (-) TimerEvent: {}
+[12.584411] (-) TimerEvent: {}
+[12.686479] (-) TimerEvent: {}
+[12.694635] (mpc_solarcar) StdoutLine: {'line': b'running install_scripts\n'}
+[12.786632] (-) TimerEvent: {}
+[12.797223] (mpc_solarcar) StdoutLine: {'line': b'Installing can_obd_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.813428] (mpc_solarcar) StdoutLine: {'line': b'Installing config_wizard_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.830980] (mpc_solarcar) StdoutLine: {'line': b'Installing dashboard_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.848667] (mpc_solarcar) StdoutLine: {'line': b'Installing distance_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.867468] (mpc_solarcar) StdoutLine: {'line': b'Installing gps_sim_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.884647] (mpc_solarcar) StdoutLine: {'line': b'Installing grade_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.889347] (-) TimerEvent: {}
+[12.905828] (mpc_solarcar) StdoutLine: {'line': b'Installing logger_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.923857] (mpc_solarcar) StdoutLine: {'line': b'Installing mpc_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.942526] (mpc_solarcar) StdoutLine: {'line': b'Installing panel_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.959077] (mpc_solarcar) StdoutLine: {'line': b'Installing preflight_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.978667] (mpc_solarcar) StdoutLine: {'line': b'Installing solar_autocal_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[12.989512] (-) TimerEvent: {}
+[12.999450] (mpc_solarcar) StdoutLine: {'line': b'Installing solar_state_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[13.022074] (mpc_solarcar) StdoutLine: {'line': b'Installing speed_command_bridge_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[13.047717] (mpc_solarcar) StdoutLine: {'line': b'Installing telemetry_text_bridge_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[13.069398] (mpc_solarcar) StdoutLine: {'line': b'Installing throttle_advisory_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[13.086692] (mpc_solarcar) StdoutLine: {'line': b'Installing weather_fetch_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[13.090477] (-) TimerEvent: {}
+[13.110466] (mpc_solarcar) StdoutLine: {'line': b'Installing wind_correction_node script to /mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/install/mpc_solarcar/lib/mpc_solarcar\n'}
+[13.134631] (mpc_solarcar) StdoutLine: {'line': b"writing list of installed files to '/mnt/c/Users/user/OneDrive - \xe5\x92\x8c\xe6\xad\x8c\xe5\xb1\xb1\xe5\xa4\xa7\xe5\xad\xa6/\xe3\x82\xbd\xe3\x83\xbc\xe3\x83\xa9\xe3\x83\xbc/\xe3\x82\xa8\xe3\x83\x8d\xe3\x83\x9e\xe3\x83\x8d/solar_ws0129-main/build/mpc_solarcar/install.log'\n"}
+[13.189195] (mpc_solarcar) CommandEnded: {'returncode': 0}
+[13.194387] (-) TimerEvent: {}
+[13.295376] (-) TimerEvent: {}
+[13.396045] (-) TimerEvent: {}
+[13.496912] (-) TimerEvent: {}
+[13.597733] (-) TimerEvent: {}
+[13.698854] (-) TimerEvent: {}
+[13.812535] (-) TimerEvent: {}
+[13.989998] (-) TimerEvent: {}
+[14.139495] (-) TimerEvent: {}
+[14.252081] (-) TimerEvent: {}
+[14.356806] (-) TimerEvent: {}
+[14.458851] (-) TimerEvent: {}
+[14.568905] (-) TimerEvent: {}
+[14.701381] (-) TimerEvent: {}
+[14.827276] (-) TimerEvent: {}
+[15.019573] (-) TimerEvent: {}
+[15.137507] (-) TimerEvent: {}
+[15.278550] (-) TimerEvent: {}
+[15.411998] (-) TimerEvent: {}
+[15.525368] (-) TimerEvent: {}
+[15.660362] (-) TimerEvent: {}
+[15.869410] (-) TimerEvent: {}
+[15.982550] (-) TimerEvent: {}
+[16.105020] (-) TimerEvent: {}
+[16.232611] (mpc_solarcar) JobEnded: {'identifier': 'mpc_solarcar', 'rc': 0}
+[16.528827] (-) TimerEvent: {}
+[16.552538] (-) EventReactorShutdown: {}

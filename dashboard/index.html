@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Solar Live Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="headline">
+        <div class="eyebrow">BWSC SOLAR LIVE</div>
+        <div class="title">Planner / Telemetry Dashboard</div>
+      </div>
+      <div class="topline">
+        <div class="chip" id="sys_state">--</div>
+        <div class="clock" id="clock">--:--:--</div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="tile hero">
+        <div class="label">Speed Command</div>
+        <div class="value big"><span id="speed_cmd">--</span><span class="unit">km/h</span></div>
+        <div class="mini-row">
+          <div>upper <span id="upper_speed_cmd">--</span></div>
+          <div>meas <span id="speed_meas">--</span></div>
+          <div>mode <span id="drive_mode">--</span></div>
+        </div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Throttle</div>
+        <div class="value"><span id="throttle">--</span><span class="unit">%</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Battery SoC</div>
+        <div class="value"><span id="soc">--</span><span class="unit">%</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Battery Temp</div>
+        <div class="value"><span id="tb">--</span><span class="unit">C</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Distance</div>
+        <div class="value"><span id="s_km">--</span><span class="unit">km</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Pack Voltage</div>
+        <div class="value"><span id="batt_v">--</span><span class="unit">V</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Pack Current</div>
+        <div class="value"><span id="batt_a">--</span><span class="unit">A</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Pack Power</div>
+        <div class="value"><span id="pack_w">--</span><span class="unit">W</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Solar Power</div>
+        <div class="value"><span id="solar_w">--</span><span class="unit">W</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Motor Power</div>
+        <div class="value"><span id="motor_w">--</span><span class="unit">W</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">G POA</div>
+        <div class="value"><span id="ghi">--</span><span class="unit">W/m²</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Slope</div>
+        <div class="value"><span id="slope">--</span><span class="unit">%</span></div>
+      </section>
+
+      <section class="tile accent">
+        <div class="label">Wind Plan</div>
+        <div class="value"><span id="wind_plan">--</span><span class="unit">m/s</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Wind Obs</div>
+        <div class="value"><span id="wind_obs">--</span><span class="unit">m/s</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Wind Forecast</div>
+        <div class="value"><span id="wind_fcst">--</span><span class="unit">m/s</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Wind Sigma</div>
+        <div class="value"><span id="wind_sigma">--</span><span class="unit">m/s</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Wind 95% Low</div>
+        <div class="value"><span id="wind_lo95">--</span><span class="unit">m/s</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Wind 95% High</div>
+        <div class="value"><span id="wind_hi95">--</span><span class="unit">m/s</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Race Progress</div>
+        <div class="value"><span id="progress_pct">--</span><span class="unit">%</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Next Stop</div>
+        <div class="value"><span id="next_stop_dist">--</span><span class="unit">km</span></div>
+        <div class="subline">ETA <span id="next_stop_eta">--</span> min</div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Finish Dist</div>
+        <div class="value"><span id="finish_dist">--</span><span class="unit">km</span></div>
+      </section>
+
+      <section class="tile">
+        <div class="label">Finish ETA</div>
+        <div class="value"><span id="finish_eta">--</span><span class="unit">h</span></div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Vehicle GPS</div>
+        <div class="text" id="vehicle_gps">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Chase GPS</div>
+        <div class="text" id="chase_gps">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Forecast Status</div>
+        <div class="text" id="forecast_status">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Wind Model Status</div>
+        <div class="text" id="wind_model_status">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Network Status</div>
+        <div class="text" id="network_status">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Calibration Status</div>
+        <div class="text" id="cal_status">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">Command Status</div>
+        <div class="text" id="command_status">--</div>
+      </section>
+
+      <section class="tile wide">
+        <div class="label">System Diag / MPC</div>
+        <div class="text"><span id="sys_diag">--</span> / <span id="mpc_state">--</span></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

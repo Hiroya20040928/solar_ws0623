@@ -1,0 +1,35 @@
+{
+  "profile_name": "bwsc_2027_demo",
+  "generated_at_utc": "2026-06-18T08:57:32.808264+00:00",
+  "start_utc": "2027-08-22T22:30:00+00:00",
+  "forecast_start_time_utc": "2027-08-22T22:30:00+00:00",
+  "forecast_mode": "relative",
+  "finish_reached": true,
+  "final_distance_km": 50.646168043216065,
+  "race_progress_pct": 100.0,
+  "final_soc": 0.8327777785845261,
+  "min_soc": 0.8327777785845261,
+  "final_tb_c": 24.257771646231504,
+  "avg_speed_kmh": 14.47033372663316,
+  "elapsed_hours": 3.5,
+  "cpu_sec": 2.4038458819999846,
+  "rows": 21,
+  "detail_rows": 21,
+  "override_count": 2,
+  "overrides": [
+    {
+      "key": "simulation.output_prefix",
+      "value": "bwsc_2027_demo_test2"
+    },
+    {
+      "key": "mpc.race_km",
+      "value": 50
+    }
+  ],
+  "out_csv": "outputs/prerace/bwsc_2027_demo_test2.csv",
+  "detail_csv": "outputs/prerace/bwsc_2027_demo_test2_detail.csv",
+  "plan_csv": "outputs/prerace/bwsc_2027_demo_test2_upper_plan.csv",
+  "report_html": "outputs/prerace/bwsc_2027_demo_test2_report.html",
+  "resolved_yaml": "outputs/prerace/bwsc_2027_demo_test2_resolved.yaml",
+  "warning": ""
+}

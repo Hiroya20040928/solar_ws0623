@@ -1,0 +1,24 @@
+[INFO] [launch]: All log files can be found below /home/hiroya0928/.ros/log/2026-06-18-11-28-23-274576-DESKTOP-E4VH7EG-699
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [mpc_node-1]: process started with pid [760]
+[INFO] [dashboard_node-2]: process started with pid [762]
+[INFO] [logger_node-3]: process started with pid [764]
+[INFO] [telemetry_text_bridge_node-4]: process started with pid [766]
+[INFO] [weather_fetch_node-5]: process started with pid [768]
+[INFO] [wind_correction_node-6]: process started with pid [770]
+[INFO] [solar_autocal_node-7]: process started with pid [772]
+[INFO] [speed_command_bridge_node-8]: process started with pid [774]
+[INFO] [distance_node-9]: process started with pid [776]
+[INFO] [grade_node-10]: process started with pid [778]
+[solar_autocal_node-7] [INFO] [1781749705.976959579] [solar_autocal_node]: SolarAutoCalNode started.
+[speed_command_bridge_node-8] [INFO] [1781749706.023934831] [speed_command_bridge_node]: SpeedCommandBridgeNode started: topic=/vehicle/speed_cmd_kmh, rate=5.0Hz, udp=False
+[distance_node-9] [INFO] [1781749706.225927113] [distance_node]: DistanceNode started.
+[grade_node-10] [INFO] [1781749706.364280813] [grade_node]: GradeNode started.
+[logger_node-3] [INFO] [1781749706.407731327] [logger_node]: LoggerNode started: outputs/logs/solar_live_20260618_112826.csv
+[telemetry_text_bridge_node-4] [INFO] [1781749706.482208174] [telemetry_text_bridge_node]: TelemetryTextBridgeNode started: inbound=True 0.0.0.0:52001, outbound=True
+[dashboard_node-2] [INFO] [1781749706.726605688] [dashboard_node]: Dashboard server at http://0.0.0.0:8080 (dir=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/dashboard)
+[weather_fetch_node-5] [INFO] [1781749709.625583379] [weather_fetch_node]: openmeteo 2026-06-18T02:28:28Z lat=-12.46340 lon=130.84560 src=fallback rows=427
+[weather_fetch_node-5] [INFO] [1781749709.710952070] [weather_fetch_node]: WeatherFetchNode started: provider=openmeteo, out=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/outputs/runtime/live_forecast_raw.csv
+[mpc_node-1] [INFO] [1781749711.090569065] [mpc_node]: Loaded 9 stop points from /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/data/race/bwsc_control_stops_sample.yaml
+[mpc_node-1] [INFO] [1781749711.500868376] [mpc_node]: MPCNode started (solarcar mode).
+[wind_correction_node-6] [INFO] [1781749712.083586818] [wind_correction_node]: WindCorrectionNode started: in=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/outputs/runtime/live_forecast_raw.csv, out=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/outputs/runtime/live_forecast_corrected.csv, source=auto

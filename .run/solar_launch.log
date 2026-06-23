@@ -1,0 +1,11 @@
+[INFO] [launch]: All log files can be found below /home/hiroya0928/.ros/log/2026-06-17-02-31-44-979431-DESKTOP-E4VH7EG-5597
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gps_sim_node-1]: process started with pid [5618]
+[INFO] [mpc_node-2]: process started with pid [5620]
+[INFO] [solar_state_node-3]: process started with pid [5622]
+[INFO] [dashboard_node-4]: process started with pid [5624]
+[solar_state_node-3] [INFO] [1781631106.620709628] [solar_state_node]: SolarStateNode started.
+[dashboard_node-4] [INFO] [1781631106.991520017] [dashboard_node]: Dashboard server at http://0.0.0.0:8080 (dir=/mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/dashboard)
+[gps_sim_node-1] [INFO] [1781631107.733394306] [gps_sim_node]: GPSSimNode started.
+[mpc_node-2] [INFO] [1781631107.872448329] [mpc_node]: Loaded 9 stop points from /mnt/c/Users/user/OneDrive - 和歌山大学/ソーラー/エネマネ/solar_ws0129-main/install/mpc_solarcar/share/mpc_solarcar/inputs/stop_points.yaml
+[mpc_node-2] [INFO] [1781631108.073112584] [mpc_node]: MPCNode started (solarcar mode).
